@@ -2,14 +2,14 @@ project:
   type: website
 
 website:
-  description: "A blog built with Quarto"
+  description: "My personal blog."
   site-url: https://jftaggart02.github.io/blog/
   title: "Joshua Taggart"
   navbar:
     right:
       - about.qmd
       - icon: github
-        href: https://github.com/
+        href: https://github.com/jftaggart02/
 format:
   html:
     theme:
