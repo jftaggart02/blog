@@ -3,20 +3,15 @@ project:
 
 website:
   description: "A blog built with Quarto"
-  site-url: https://your-website-url.example.com # you must change this appropriately for RSS feeds to work properly
+  site-url: https://jftaggart02.github.io/blog/
   title: "Joshua Taggart"
   navbar:
     right:
       - about.qmd
       - icon: github
         href: https://github.com/
-      - icon: bluesky
-        href: https://bsky.app/
 format:
   html:
     theme:
       - lux
     css: styles.css
-
-
-
